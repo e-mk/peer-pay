@@ -36,3 +36,6 @@ yarn-error.log*
 next-env.d.ts
 yarn.lock
 src/ernest_key.json
+
+# never commit env files
+.env
